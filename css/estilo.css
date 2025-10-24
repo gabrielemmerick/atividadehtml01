@@ -1,0 +1,81 @@
+body {
+    
+    background-image: url('img/bg.jpg');
+    background-color: rgb(230, 178, 67);
+}
+
+img {
+    width: 800;
+    height: 500;
+}
+
+.imgzelda {
+    width: 800px;
+    height: 500px;
+    outline: auto;
+    border-radius: 20px;    
+}
+
+h1 {
+    text-align: center;
+    font-size: 64px;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgb(221, 67, 67);
+}
+
+h2 {
+    text-align: center;
+    font-size: 52px;
+    color: rgb(221, 67, 67);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h3 {
+    text-align: center;
+    font-size: 24px;
+    color: rgb(221, 67, 67);
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+p {
+    text-align: center;
+    font-size: 32px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    color: rgb(102, 37, 37);
+}
+
+li {
+    text-align: center;
+    font-size: 32px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic;
+    color: rgb(102, 37, 37);
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.imgmario {
+    width: 800px;
+    height: 500px;
+    outline: auto;
+    border-radius: 20px;
+}
+
+.imgpokemon {
+    width: 800px;
+    height: 500px;
+    outline: auto;
+    border-radius: 20px;
+}
+
+.imgsonic {
+    width: 800px;
+    height: 500px;
+    outline: auto;
+    border-radius: 20px;
+}
